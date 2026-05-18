@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BridgePay</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>BridgePay</h1>
+      <p>Global wallet, transfers, KYC/AML, and real FX conversion.</p>
+    </header>
+
+    <section>
+      <h2>User onboarding</h2>
+      <form id="userForm">
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="text" name="fullName" placeholder="Full name" required />
+        <input type="date" name="dob" required />
+        <input type="text" name="country" placeholder="Country code (e.g. US)" required />
+        <button type="submit">Create User</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>KYC verification</h2>
+      <form id="kycForm">
+        <input type="text" name="userId" placeholder="User ID" required />
+        <input type="text" name="documentType" placeholder="Document Type" required />
+        <input type="text" name="documentNumber" placeholder="Document Number" required />
+        <input type="text" name="country" placeholder="Country code" required />
+        <button type="submit">Submit KYC</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Wallet management</h2>
+      <form id="walletForm">
+        <input type="text" name="ownerId" placeholder="User ID" required />
+        <select name="currency" required>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="CAD">CAD</option>
+          <option value="AUD">AUD</option>
+          <option value="SGD">SGD</option>
+          <option value="JPY">JPY</option>
+          <option value="MXN">MXN</option>
+          <option value="INR">INR</option>
+        </select>
+        <button type="submit">Create Wallet</button>
+      </form>
+
+      <form id="depositForm">
+        <input type="text" name="walletId" placeholder="Wallet ID" required />
+        <input type="number" name="amount" placeholder="Amount" step="0.01" required />
+        <button type="submit">Deposit Funds</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Transfers</h2>
+      <form id="transferForm">
+        <input type="text" name="fromWalletId" placeholder="From wallet ID" required />
+        <input type="text" name="toWalletId" placeholder="To wallet ID" />
+        <input type="text" name="toExternalAccount" placeholder="External account" />
+        <input type="text" name="toExternalBank" placeholder="External bank" />
+        <input type="text" name="toExternalCountry" placeholder="External country code" />
+        <select name="currency" required>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="CAD">CAD</option>
+          <option value="AUD">AUD</option>
+          <option value="SGD">SGD</option>
+          <option value="JPY">JPY</option>
+          <option value="MXN">MXN</option>
+          <option value="INR">INR</option>
+        </select>
+        <input type="number" name="amount" placeholder="Amount" step="0.01" required />
+        <select name="convertToCurrency">
+          <option value="">Same currency</option>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="CAD">CAD</option>
+          <option value="AUD">AUD</option>
+          <option value="SGD">SGD</option>
+          <option value="JPY">JPY</option>
+          <option value="MXN">MXN</option>
+          <option value="INR">INR</option>
+        </select>
+        <button type="submit">Create Transfer</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Exchange quote</h2>
+      <form id="quoteForm">
+        <select name="from" required>
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+          <option value="CAD">CAD</option>
+          <option value="AUD">AUD</option>
+          <option value="SGD">SGD</option>
+          <option value="JPY">JPY</option>
+          <option value="MXN">MXN</option>
+          <option value="INR">INR</option>
+        </select>
+        <select name="to" required>
+          <option value="EUR">EUR</option>
+          <option value="USD">USD</option>
+          <option value="GBP">GBP</option>
+          <option value="CAD">CAD</option>
+          <option value="AUD">AUD</option>
+          <option value="SGD">SGD</option>
+          <option value="JPY">JPY</option>
+          <option value="MXN">MXN</option>
+          <option value="INR">INR</option>
+        </select>
+        <input type="number" name="amount" placeholder="Amount" step="0.01" required />
+        <button type="submit">Get Quote</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Response</h2>
+      <pre id="response">Ready.</pre>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
