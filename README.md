@@ -24,7 +24,7 @@ BridgePay is a complete fintech backend with multi-currency wallets, transfers, 
    npm run dev
    ```
 
-3. Open browser at `http://localhost:4000`
+3. Open browser at `
 
 ## API endpoints
 - `POST /api/users` - Create user
