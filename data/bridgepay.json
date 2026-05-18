@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "a7097157-74b6-4c62-bc80-265b06353332",
+      "email": "kodarara@gmail.com",
+      "fullName": "Stone Bridge",
+      "dob": "1990-04-14",
+      "country": "NG",
+      "kycStatus": "pending",
+      "amlStatus": "clear",
+      "createdAt": "2026-05-18T00:04:44.377Z"
+    }
+  ],
+  "wallets": [],
+  "transfers": [],
+  "kyc_profiles": [],
+  "aml_checks": []
+}
